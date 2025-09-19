@@ -1,0 +1,1 @@
+<img src="{{ asset('image/logobrin.png') }}" alt="Logo Institusi" class="h-12 w-auto">
